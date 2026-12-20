@@ -17,8 +17,8 @@ The task is to return the maximum size among all such sets.
 ```java
 /*
 Program to find the Longest Length of Nested Set in a Permutation Array
-Developed by: Rohit GP
-RegisterNumber:  212224220082
+Developed by: Tauqir Ahmed S
+RegisterNumber:  212224040349
 */
 
 import java.util.*;
